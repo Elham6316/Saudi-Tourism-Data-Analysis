@@ -1,63 +1,24 @@
-# Saudi Tourism Data Analysis
+# 🇸🇦 Saudi Tourism Data Analysis
 
-## Project Overview
+An end-to-end data analysis project using Python, Excel, SQL, and Power BI to explore Saudi tourism data and build interactive dashboards.
 
-This project analyzes Saudi tourism data using Python, Excel, and Power BI to extract insights, visualize trends, and build interactive dashboards.
-
----
-
-## Tools & Technologies
+## 🛠️ Tools
 
 - Python
 - Pandas
 - NumPy
-- Matplotlib
 - SQL
-- Microsoft Excel
+- Excel
 - Power BI
 
----
+## 📊 Project Highlights
 
-## Project Workflow
-
-1. Data Cleaning
-2. Data Transformation
-3. Exploratory Data Analysis (EDA)
-4. Data Visualization
-5. Dashboard Development
-6. Business Insights
-
----
-
-## Key Analysis
-
-- Tourism purpose analysis
-- Monthly visitor trends
-- Spending analysis
-- Regional comparison
-- KPI reporting
-
----
-
-## Project Files
-
-- SA_Python.ipynb
-- SA_dataset.xlsx
-- Power BI Dashboard
-
----
-
-## Dashboard
-
-(ضع صورة الداشبورد هنا)
-
----
-
-## Skills Demonstrated
-
-- Data Cleaning
-- Data Analysis
-- EDA
-- Dashboard Development
+- Data Cleaning & Transformation
+- Exploratory Data Analysis (EDA)
 - Data Visualization
-- Business Intelligence
+- Interactive Dashboard
+- KPI Reporting
+
+## 📷 Dashboard
+
+![Dashboard](SA_dashboard.png)
